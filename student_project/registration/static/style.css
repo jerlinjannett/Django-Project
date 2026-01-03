@@ -1,0 +1,25 @@
+body {
+    background-image: url("bgf.jpg");
+    background-size: cover;
+    font-family: Arial;
+}
+
+.form-box {
+    background: white;
+    width: 350px;
+    padding: 20px;
+    margin: 50px auto;
+    border-radius: 10px;
+}
+
+table {
+    margin: auto;
+    background: white;
+    width: 80%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+}
